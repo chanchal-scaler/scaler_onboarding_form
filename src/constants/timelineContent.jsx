@@ -390,6 +390,188 @@ const ONLINE_MBA_TIMELINE_CONTENT = {
   },
 };
 
+const HYBRID_ADVANCED_AGENTIC_AI_TIMELINE_CONTENT = {
+  hero: {
+    eyebrow: "Your 2-year roadmap to",
+    title: "Learning and Building, with and from, AI.",
+    subcopy:
+      "TL;DR: Meet and greet orientation session, foundational modules, core modules, choose a specialization, placements, and mentor check-ins all along the way.",
+  },
+  milestones: [
+    {
+      id: "day-0",
+      time: "Day 0",
+      title: "Meet and Greet session",
+      copy:
+        "Orientation session, features including your 24 x 7 AI companion and clarity on what the year will demand from you.",
+      side: "left",
+      expandable: true,
+      image: "/assets/roadmap/1st-milestone.png",
+      imageTag: "Meet & Greet preview",
+      expandTitle: "Meet and Greet Session",
+    },
+    {
+      id: "day-1",
+      time: "Day 1",
+      title: "First mentor session",
+      copy:
+        "Learners who lock in mentors in Week 1 are 2-3× more likely to get roadmap clarity and hit milestones faster. Top mentor's slots are filling quickly — pick yours now.",
+      side: "right",
+      expandable: true,
+      image: "/assets/roadmap/2nd-milestone.png",
+      imageTag: "Mentor and dashboard preview",
+      expandTitle: "Select a mentor from a pool of Industry veterans and plan your scaler journey",
+    },
+    {
+      id: "day-2",
+      time: "Day 2",
+      title: "First class",
+      copyNode: (
+        <>
+          We didn&apos;t add an AI module. We rebuilt everything. Learn from the <strong>top 1%</strong> in
+          AI. 24x7 <strong>AI companion</strong> for any support.
+        </>
+      ),
+      chips: [{ label: "24x7 AI companion" }, { label: "AI lab sessions" }],
+      side: "left",
+      expandable: true,
+      image: "/assets/roadmap/3rd-milestone-new.png",
+      imageTag: "Class experience preview",
+      expandTitle: "First class",
+    },
+    {
+      id: "month-1-start",
+      time: "Month 1",
+      title: "Start solving problems",
+      copy:
+        "Top performers don't get lucky — they get obsessively consistent. Your live dashboard shows exactly where you stand vs your cohort. Build your performance streak before it builds the gap.",
+      side: "right",
+      expandable: false,
+    },
+    {
+      id: "month-2-resume",
+      time: "Month 2",
+      title: "Build your resume",
+      copy:
+        "99.7% of ATS recruiters use keywords to search, making more than 75% of resumes invisible. Build your resume on Career Hub with AI-optimized, battle-tested templates reviewed by industry experts who've hired at top companies.",
+      side: "left",
+      expandable: false,
+    },
+    {
+      id: "month-1-community",
+      time: "Month 3",
+      title: "Join community events",
+      copy:
+        "Referrals. Inside intel. Real talk from engineers already inside top companies. Your city community is where careers quietly get made — but only if you show up.",
+      side: "right",
+      expandable: true,
+      image: "/assets/roadmap/community.jpeg",
+      imageTag: "Community event preview",
+      expandTitle: "Join community events",
+      carouselSlides: COMMUNITY_CAROUSEL_SLIDES,
+      carouselCaption: "Community event gallery",
+    },
+    {
+      id: "month-3-mock",
+      time: "Month 3",
+      title: "Attempt AI mock interviews",
+      copy:
+        "Practice until a Google L5 loop feels routine. AI feedback in real time. Optional human panels with actual FAANG engineers. Go again, and again.",
+      side: "left",
+      expandable: false,
+    },
+    {
+      id: "month-5-mentor",
+      time: "Month 5",
+      title: "Mentor check-in",
+      copy: "Review progress and help resolve any concerns or feedback regarding your course.",
+      side: "right",
+      expandable: false,
+    },
+    {
+      id: "month-7-enterprise-project",
+      time: "Month 7",
+      title: "Enterprise project",
+      copy:
+        "Use learnings for a practical project. Production-grade systems that look like real engineering work on your resume.",
+      side: "left",
+      expandable: false,
+      chips: [{ label: "AI literacy" }],
+    },
+    {
+      id: "month-8-mentor",
+      time: "Month 8",
+      title: "Mentor check-in",
+      copy: "Review progress and help resolve any concerns or feedback regarding your course.",
+      side: "right",
+      expandable: false,
+    },
+    {
+      id: "month-13-track",
+      time: "Month 13",
+      title: "Choose a specialisation track",
+      copy: "Choose between multiple Industry vetted specialisation tracks.",
+      side: "left",
+      expandable: false,
+    },
+    {
+      id: "month-13-placement",
+      time: "Month 13",
+      title: "Placement assistance begins",
+      copy:
+        "Clear skill certification rounds at end of core modules and start applying to jobs from over 900+ hiring partners.",
+      side: "right",
+      expandable: true,
+      image: "/assets/roadmap/4th-milestone.png",
+      imageTag: "Careers Hub preview",
+      expandTitle: "Get skills, build your resume and apply to jobs on Careerhub",
+    },
+    {
+      id: "month-18-congrats",
+      time: "Month 18",
+      title: "Congrats, now you are industry ready!",
+      copy: "Clear skill certifications and be eligible to apply for all the roles.",
+      side: "left",
+      expandable: false,
+      chips: [
+        { label: "AI infused UI engineer", variant: "ai" },
+        { label: "AI augmented SWE", variant: "ai" },
+        { label: "Multi-modal AI engineer", variant: "ai" },
+        { label: "AI architect", variant: "ai" },
+        { label: "Decision scientist", variant: "ai" },
+        { label: "AI analyst", variant: "ai" },
+        { label: "AI Platform Engineer", variant: "ai" },
+        { label: "Agentic Workflow Designer", variant: "ai" },
+        { label: "GPU Infrastructure Specialist", variant: "ai" },
+        { label: "Semantic Knowledge Engineer", variant: "ai" },
+        { label: "ML systems engineer", variant: "ai" },
+        { label: "Forward deployed engineer", variant: "ai" },
+        { label: "Senior SWE" },
+      ],
+    },
+    {
+      id: "beyond-y2",
+      time: "Beyond year 2",
+      title: "Your Life long learning partner",
+      copy:
+        "You will have lifetime access to live and existing course material where we are keeping you updated with latest advancements in tech, so your learning continues.",
+      side: "right",
+      expandable: false,
+    },
+  ],
+  expandPanelLabel: "Milestone walkthrough",
+  callback: {
+    successLabel: "Callback requested, expect a call in 24-48hrs",
+    requestingLabel: "Requesting callback...",
+    limitReachedLabel: "Callback request limit reached",
+    defaultLabel: "Questions? Request a callback",
+    error: "Could not raise callback request. Please try again.",
+    popupTitle: "Request raised",
+    popupCopy: "Your dedicated learning success manager will contact you within 24 - 48hrs",
+    popupButtonLabel: "Okay",
+  },
+};
+
 export const TIMELINE_CONTENT_BY_FORM_GROUP_LABEL = {
   Onboarding_Form_Academy_V3: DEFAULT_TIMELINE_CONTENT,
   Onboarding_Form_DSML_V3: DEFAULT_TIMELINE_CONTENT,
@@ -397,6 +579,7 @@ export const TIMELINE_CONTENT_BY_FORM_GROUP_LABEL = {
   Onboarding_Form_AI_ML_V3: DEFAULT_TIMELINE_CONTENT,
   Onboarding_Form_FDE_V3: DEFAULT_TIMELINE_CONTENT,
   Onboarding_Form_Online_MBA_V3: ONLINE_MBA_TIMELINE_CONTENT,
+  Onboarding_Form_Hybrid_Advanced_Agentic_Ai_V3: HYBRID_ADVANCED_AGENTIC_AI_TIMELINE_CONTENT,
 };
 
 export function getTimelineContent(formGroupLabel) {
